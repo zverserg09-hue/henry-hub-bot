@@ -30,8 +30,8 @@
     "1": "neutral",
     "2": "up"
   },
-  "backtest_accuracy": 0.5820000000000001,
-  "backtest_f1": 0.5974255339137087,
-  "train_date": "2026-11-01T03:39:12.870874",
+  "backtest_accuracy": 0.583,
+  "backtest_f1": 0.5921351977915348,
+  "train_date": "2026-12-01T20:15:47.479310",
   "train_samples": 1053
 }
