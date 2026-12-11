@@ -1,21 +1,21 @@
 {
-  "ts": 1796874709.502601,
-  "updated_at": "2026-12-10T03:51:49.502604+00:00",
+  "ts": 1796969960.0650318,
+  "updated_at": "2026-12-11T06:19:20.065036+00:00",
   "storage": {
     "status": "ok",
-    "storage": 3834.0,
-    "change": -24.0,
+    "storage": 3811.0,
+    "change": -23.0,
     "five_year_avg": 3300.0,
-    "deviation_pct": 16.18181818181818,
-    "latest_period": "2026-11-27",
+    "deviation_pct": 15.484848484848484,
+    "latest_period": "2026-12-04",
     "source": "eia_api"
   },
   "powerburn": {
     "status": "ok",
-    "daily_bcf": 6.651,
-    "ng_pct": 42.20011649287908,
-    "coal_pct": 2.3652622802910037,
-    "latest_period": "2026-12-09T07",
+    "daily_bcf": 6.912180000000001,
+    "ng_pct": 41.39778570735546,
+    "coal_pct": 2.792121689071916,
+    "latest_period": "2026-12-10T07",
     "source": "eia_api"
   }
 }
